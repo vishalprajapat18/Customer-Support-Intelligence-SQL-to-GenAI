@@ -1,9 +1,7 @@
 -- ============================================================
 -- Basic EDA queries (Q0.1 - Q0.5)
 -- Profiling queries to establish the size and shape of the
--- data before the deeper analysis. Basic aggregation, CTEs,
--- and subqueries.
---
+-- data.
 -- Schema:
 --   customers(customer_id, email, name, age, gender)
 --   products(product_id, product_name, category)

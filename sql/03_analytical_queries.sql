@@ -1,8 +1,7 @@
 -- ============================================================
 -- 15 ANALYTICAL QUERIES — Customer Support Operations
--- Written for SQL Server Management Studio (T-SQL)
 --
--- Schema (built from a flat CSV — see setup script):
+-- Schema (built from a flat CSV):
 --   customers(customer_id, email, name, age, gender)
 --   products(product_id, product_name, category)
 --   ticket_subjects(subject_id, subject_name)
@@ -18,7 +17,6 @@
 -- Q1: OVERALL TICKET HEALTH
 -- The starting point for any ops review — what share of 
 -- tickets is actually getting resolved?
--- ────────────────────────────────────────────────────────────
 
 SELECT
     status,

@@ -16,7 +16,7 @@ SELECT TOP 5 * FROM raw_tickets;
 -- One row per unique email. Some repeat customers have
 -- inconsistent demographics across tickets (data quality issue)
 -- — we take MAX() as a consistent single value per customer.
--- In production you'd flag this for the CRM team.
+-- In production flag this for the CRM team.
 
 CREATE TABLE customers (
     customer_id   INT IDENTITY(1,1) PRIMARY KEY,
@@ -40,7 +40,7 @@ GROUP BY Customer_Email;
 -- 42 unique products. We add a category column because ops
 -- teams staff and train by product line, not individual SKU.
 -- Category is inferred from product names — in production
--- you'd validate this mapping with the product team.
+-- Validate this mapping with the product team.
 
 CREATE TABLE products (
     product_id    INT IDENTITY(1,1) PRIMARY KEY,
